@@ -2,7 +2,7 @@
   "name": "AgentReady Tools open catalog",
   "source": "https://agentready-tools.com/tools.json",
   "source_updated": "2026-11-16",
-  "source_count": 389,
+  "source_count": 392,
   "data_license": "CC-BY-4.0",
   "tools": [
     {
@@ -4310,6 +4310,22 @@
       "agentready_url": "https://agentready-tools.com/tools/people-data-labs?ref=github"
     },
     {
+      "slug": "pepys",
+      "name": "Pepys",
+      "category": "Speech",
+      "agent_readiness_checks": {
+        "machine_readable": "yes",
+        "auth_type": "unknown",
+        "pay_per_use": "yes",
+        "agent_controls": "unknown",
+        "tool_annotations": "unknown",
+        "liveness": "unknown"
+      },
+      "mcp": true,
+      "openapi": null,
+      "agentready_url": "https://agentready-tools.com/tools/pepys?ref=github"
+    },
+    {
       "slug": "perigon",
       "name": "Perigon",
       "category": "News and current-events APIs",
@@ -4500,6 +4516,22 @@
       "mcp": true,
       "openapi": null,
       "agentready_url": "https://agentready-tools.com/tools/playwright-mcp?ref=github"
+    },
+    {
+      "slug": "podigee-mcp",
+      "name": "Podigee MCP",
+      "category": "Official platform servers",
+      "agent_readiness_checks": {
+        "machine_readable": "yes",
+        "auth_type": "unknown",
+        "pay_per_use": "unknown",
+        "agent_controls": "unknown",
+        "tool_annotations": "unknown",
+        "liveness": "unknown"
+      },
+      "mcp": true,
+      "openapi": null,
+      "agentready_url": "https://agentready-tools.com/tools/podigee-mcp?ref=github"
     },
     {
       "slug": "polar",
@@ -4980,6 +5012,22 @@
       "mcp": false,
       "openapi": null,
       "agentready_url": "https://agentready-tools.com/tools/sam-gov-opportunities?ref=github"
+    },
+    {
+      "slug": "sandscale",
+      "name": "Sandscale",
+      "category": "Code sandboxes",
+      "agent_readiness_checks": {
+        "machine_readable": "yes",
+        "auth_type": "unknown",
+        "pay_per_use": "yes",
+        "agent_controls": "unknown",
+        "tool_annotations": "unknown",
+        "liveness": "unknown"
+      },
+      "mcp": true,
+      "openapi": null,
+      "agentready_url": "https://agentready-tools.com/tools/sandscale?ref=github"
     },
     {
       "slug": "scite",
@@ -5820,7 +5868,7 @@
       "agent_readiness_checks": {
         "machine_readable": "yes",
         "auth_type": "unknown",
-        "pay_per_use": "yes",
+        "pay_per_use": "unknown",
         "agent_controls": "unknown",
         "tool_annotations": "unknown",
         "liveness": "unknown"
