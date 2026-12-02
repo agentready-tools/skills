@@ -2,7 +2,7 @@
   "name": "AgentReady Tools open catalog",
   "source": "https://agentready-tools.com/tools.json",
   "source_updated": "2026-11-16",
-  "source_count": 392,
+  "source_count": 394,
   "data_license": "CC-BY-4.0",
   "tools": [
     {
@@ -3318,6 +3318,22 @@
       "agentready_url": "https://agentready-tools.com/tools/mailgun?ref=github"
     },
     {
+      "slug": "mails0",
+      "name": "mails0",
+      "category": "Email, SMS, and voice",
+      "agent_readiness_checks": {
+        "machine_readable": "yes",
+        "auth_type": "unknown",
+        "pay_per_use": "unknown",
+        "agent_controls": "unknown",
+        "tool_annotations": "unknown",
+        "liveness": "unknown"
+      },
+      "mcp": true,
+      "openapi": null,
+      "agentready_url": "https://agentready-tools.com/tools/mails0?ref=github"
+    },
+    {
       "slug": "make-mcp",
       "name": "Make MCP",
       "category": "Official platform servers",
@@ -3748,6 +3764,22 @@
       "mcp": false,
       "openapi": null,
       "agentready_url": "https://agentready-tools.com/tools/modern-treasury?ref=github"
+    },
+    {
+      "slug": "moderncv",
+      "name": "ModernCV",
+      "category": "Jobs",
+      "agent_readiness_checks": {
+        "machine_readable": "yes",
+        "auth_type": "unknown",
+        "pay_per_use": "yes",
+        "agent_controls": "unknown",
+        "tool_annotations": "unknown",
+        "liveness": "unknown"
+      },
+      "mcp": true,
+      "openapi": null,
+      "agentready_url": "https://agentready-tools.com/tools/moderncv?ref=github"
     },
     {
       "slug": "monday-com",
