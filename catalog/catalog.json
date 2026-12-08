@@ -2,7 +2,7 @@
   "name": "AgentReady Tools open catalog",
   "source": "https://agentready-tools.com/tools.json",
   "source_updated": "2026-11-16",
-  "source_count": 394,
+  "source_count": 415,
   "data_license": "CC-BY-4.0",
   "tools": [
     {
@@ -1418,8 +1418,8 @@
       "name": "Crunchbase API",
       "category": "Venture capital and investment research",
       "agent_readiness_checks": {
-        "machine_readable": "unknown",
-        "auth_type": "unknown",
+        "machine_readable": "yes",
+        "auth_type": "yes",
         "pay_per_use": "unknown",
         "agent_controls": "unknown",
         "tool_annotations": "unknown",
@@ -1492,6 +1492,22 @@
       "mcp": false,
       "openapi": null,
       "agentready_url": "https://agentready-tools.com/tools/data-europa?ref=github"
+    },
+    {
+      "slug": "data-galactica",
+      "name": "Data Galactica",
+      "category": "Company and people enrichment (official APIs)",
+      "agent_readiness_checks": {
+        "machine_readable": "yes",
+        "auth_type": "unknown",
+        "pay_per_use": "yes",
+        "agent_controls": "unknown",
+        "tool_annotations": "unknown",
+        "liveness": "unknown"
+      },
+      "mcp": true,
+      "openapi": null,
+      "agentready_url": "https://agentready-tools.com/tools/data-galactica?ref=github"
     },
     {
       "slug": "data-gov-in",
@@ -1846,6 +1862,22 @@
       "agentready_url": "https://agentready-tools.com/tools/ecfr?ref=github"
     },
     {
+      "slug": "ecourtsindia",
+      "name": "eCourtsIndia",
+      "category": "Government, Regulation, Legal & Policy",
+      "agent_readiness_checks": {
+        "machine_readable": "yes",
+        "auth_type": "unknown",
+        "pay_per_use": "yes",
+        "agent_controls": "unknown",
+        "tool_annotations": "unknown",
+        "liveness": "unknown"
+      },
+      "mcp": true,
+      "openapi": null,
+      "agentready_url": "https://agentready-tools.com/tools/ecourtsindia?ref=github"
+    },
+    {
       "slug": "egov-laws-jp",
       "name": "Japan e-Gov Laws API",
       "category": "Government, Regulation, Legal & Policy",
@@ -1908,6 +1940,22 @@
       "mcp": true,
       "openapi": null,
       "agentready_url": "https://agentready-tools.com/tools/eodhd?ref=github"
+    },
+    {
+      "slug": "esimadvice",
+      "name": "eSIMAdvice",
+      "category": "Flights and travel",
+      "agent_readiness_checks": {
+        "machine_readable": "yes",
+        "auth_type": "unknown",
+        "pay_per_use": "yes",
+        "agent_controls": "unknown",
+        "tool_annotations": "unknown",
+        "liveness": "unknown"
+      },
+      "mcp": true,
+      "openapi": null,
+      "agentready_url": "https://agentready-tools.com/tools/esimadvice?ref=github"
     },
     {
       "slug": "eur-lex",
@@ -2036,6 +2084,22 @@
       "mcp": false,
       "openapi": null,
       "agentready_url": "https://agentready-tools.com/tools/extend?ref=github"
+    },
+    {
+      "slug": "face-ai-face-swap",
+      "name": "Face AI Face Swap",
+      "category": "Image and video generation APIs",
+      "agent_readiness_checks": {
+        "machine_readable": "unknown",
+        "auth_type": "unknown",
+        "pay_per_use": "yes",
+        "agent_controls": "unknown",
+        "tool_annotations": "unknown",
+        "liveness": "unknown"
+      },
+      "mcp": false,
+      "openapi": null,
+      "agentready_url": "https://agentready-tools.com/tools/face-ai-face-swap?ref=github"
     },
     {
       "slug": "fal-ai",
@@ -2379,9 +2443,9 @@
       "category": "Official platform servers",
       "agent_readiness_checks": {
         "machine_readable": "yes",
-        "auth_type": "unknown",
+        "auth_type": "yes",
         "pay_per_use": "unknown",
-        "agent_controls": "unknown",
+        "agent_controls": "yes",
         "tool_annotations": "unknown",
         "liveness": "unknown"
       },
@@ -2459,9 +2523,9 @@
       "category": "Marketing and ads",
       "agent_readiness_checks": {
         "machine_readable": "yes",
-        "auth_type": "unknown",
+        "auth_type": "yes",
         "pay_per_use": "unknown",
-        "agent_controls": "unknown",
+        "agent_controls": "yes",
         "tool_annotations": "unknown",
         "liveness": "unknown"
       },
@@ -2587,9 +2651,9 @@
       "category": "Workplace and collaboration",
       "agent_readiness_checks": {
         "machine_readable": "yes",
-        "auth_type": "unknown",
+        "auth_type": "yes",
         "pay_per_use": "unknown",
-        "agent_controls": "unknown",
+        "agent_controls": "yes",
         "tool_annotations": "unknown",
         "liveness": "unknown"
       },
@@ -2708,6 +2772,22 @@
       "mcp": false,
       "openapi": null,
       "agentready_url": "https://agentready-tools.com/tools/helius?ref=github"
+    },
+    {
+      "slug": "hol-guard",
+      "name": "HOL Guard",
+      "category": "DevOps, cloud and code security",
+      "agent_readiness_checks": {
+        "machine_readable": "unknown",
+        "auth_type": "unknown",
+        "pay_per_use": "yes",
+        "agent_controls": "unknown",
+        "tool_annotations": "unknown",
+        "liveness": "unknown"
+      },
+      "mcp": false,
+      "openapi": null,
+      "agentready_url": "https://agentready-tools.com/tools/hol-guard?ref=github"
     },
     {
       "slug": "hong-kong-elegislation",
@@ -2838,6 +2918,70 @@
       "agentready_url": "https://agentready-tools.com/tools/india-code?ref=github"
     },
     {
+      "slug": "india-property-register",
+      "name": "India Property Register",
+      "category": "Real estate data",
+      "agent_readiness_checks": {
+        "machine_readable": "yes",
+        "auth_type": "unknown",
+        "pay_per_use": "yes",
+        "agent_controls": "unknown",
+        "tool_annotations": "unknown",
+        "liveness": "unknown"
+      },
+      "mcp": true,
+      "openapi": null,
+      "agentready_url": "https://agentready-tools.com/tools/india-property-register?ref=github"
+    },
+    {
+      "slug": "indiacos",
+      "name": "IndiaCos",
+      "category": "Company and people enrichment (official APIs)",
+      "agent_readiness_checks": {
+        "machine_readable": "yes",
+        "auth_type": "unknown",
+        "pay_per_use": "yes",
+        "agent_controls": "unknown",
+        "tool_annotations": "unknown",
+        "liveness": "unknown"
+      },
+      "mcp": true,
+      "openapi": null,
+      "agentready_url": "https://agentready-tools.com/tools/indiacos?ref=github"
+    },
+    {
+      "slug": "indiainsurances",
+      "name": "IndiaInsurances",
+      "category": "Government, Regulation, Legal & Policy",
+      "agent_readiness_checks": {
+        "machine_readable": "yes",
+        "auth_type": "unknown",
+        "pay_per_use": "yes",
+        "agent_controls": "unknown",
+        "tool_annotations": "unknown",
+        "liveness": "unknown"
+      },
+      "mcp": true,
+      "openapi": null,
+      "agentready_url": "https://agentready-tools.com/tools/indiainsurances?ref=github"
+    },
+    {
+      "slug": "indiarestros",
+      "name": "IndiaRestros",
+      "category": "Maps and local",
+      "agent_readiness_checks": {
+        "machine_readable": "yes",
+        "auth_type": "unknown",
+        "pay_per_use": "yes",
+        "agent_controls": "unknown",
+        "tool_annotations": "unknown",
+        "liveness": "unknown"
+      },
+      "mcp": true,
+      "openapi": null,
+      "agentready_url": "https://agentready-tools.com/tools/indiarestros?ref=github"
+    },
+    {
       "slug": "instantly",
       "name": "Instantly",
       "category": "CRM and official sales APIs",
@@ -2964,6 +3108,22 @@
       "mcp": false,
       "openapi": null,
       "agentready_url": "https://agentready-tools.com/tools/keap?ref=github"
+    },
+    {
+      "slug": "keeprouter",
+      "name": "KeepRouter",
+      "category": "LLM inference and AI gateways",
+      "agent_readiness_checks": {
+        "machine_readable": "unknown",
+        "auth_type": "unknown",
+        "pay_per_use": "yes",
+        "agent_controls": "unknown",
+        "tool_annotations": "unknown",
+        "liveness": "unknown"
+      },
+      "mcp": false,
+      "openapi": null,
+      "agentready_url": "https://agentready-tools.com/tools/keeprouter?ref=github"
     },
     {
       "slug": "kernel",
@@ -3147,9 +3307,9 @@
       "category": "Official platform servers",
       "agent_readiness_checks": {
         "machine_readable": "yes",
-        "auth_type": "unknown",
+        "auth_type": "yes",
         "pay_per_use": "unknown",
-        "agent_controls": "unknown",
+        "agent_controls": "yes",
         "tool_annotations": "unknown",
         "liveness": "unknown"
       },
@@ -3163,7 +3323,7 @@
       "category": "Flights and travel",
       "agent_readiness_checks": {
         "machine_readable": "yes",
-        "auth_type": "unknown",
+        "auth_type": "yes",
         "pay_per_use": "yes",
         "agent_controls": "unknown",
         "tool_annotations": "unknown",
@@ -3606,6 +3766,22 @@
       "agentready_url": "https://agentready-tools.com/tools/mem0?ref=github"
     },
     {
+      "slug": "menlo-insurance",
+      "name": "Menlo Insurance",
+      "category": "CRM and official sales APIs",
+      "agent_readiness_checks": {
+        "machine_readable": "yes",
+        "auth_type": "unknown",
+        "pay_per_use": "unknown",
+        "agent_controls": "unknown",
+        "tool_annotations": "unknown",
+        "liveness": "unknown"
+      },
+      "mcp": true,
+      "openapi": null,
+      "agentready_url": "https://agentready-tools.com/tools/menlo-insurance?ref=github"
+    },
+    {
       "slug": "mercury",
       "name": "Mercury",
       "category": "Banking, accounting, and open banking",
@@ -4036,6 +4212,22 @@
       "mcp": false,
       "openapi": null,
       "agentready_url": "https://agentready-tools.com/tools/okta-cross-app-access?ref=github"
+    },
+    {
+      "slug": "onehop",
+      "name": "OneHop",
+      "category": "LLM inference and AI gateways",
+      "agent_readiness_checks": {
+        "machine_readable": "unknown",
+        "auth_type": "unknown",
+        "pay_per_use": "unknown",
+        "agent_controls": "unknown",
+        "tool_annotations": "unknown",
+        "liveness": "unknown"
+      },
+      "mcp": false,
+      "openapi": null,
+      "agentready_url": "https://agentready-tools.com/tools/onehop?ref=github"
     },
     {
       "slug": "open-meteo",
@@ -4582,6 +4774,22 @@
       "agentready_url": "https://agentready-tools.com/tools/polar?ref=github"
     },
     {
+      "slug": "poptin-mcp",
+      "name": "Poptin MCP",
+      "category": "Marketing and ads",
+      "agent_readiness_checks": {
+        "machine_readable": "yes",
+        "auth_type": "unknown",
+        "pay_per_use": "unknown",
+        "agent_controls": "unknown",
+        "tool_annotations": "unknown",
+        "liveness": "unknown"
+      },
+      "mcp": true,
+      "openapi": null,
+      "agentready_url": "https://agentready-tools.com/tools/poptin-mcp?ref=github"
+    },
+    {
       "slug": "posthog-mcp",
       "name": "PostHog MCP server",
       "category": "Data and product analytics",
@@ -4886,6 +5094,22 @@
       "agentready_url": "https://agentready-tools.com/tools/regulations-gov?ref=github"
     },
     {
+      "slug": "remotion-mcp",
+      "name": "Remotion MCP",
+      "category": "Image and video generation APIs",
+      "agent_readiness_checks": {
+        "machine_readable": "yes",
+        "auth_type": "unknown",
+        "pay_per_use": "unknown",
+        "agent_controls": "unknown",
+        "tool_annotations": "unknown",
+        "liveness": "unknown"
+      },
+      "mcp": true,
+      "openapi": null,
+      "agentready_url": "https://agentready-tools.com/tools/remotion-mcp?ref=github"
+    },
+    {
       "slug": "render-mcp",
       "name": "Render MCP",
       "category": "Official platform servers",
@@ -4950,6 +5174,22 @@
       "agentready_url": "https://agentready-tools.com/tools/resend?ref=github"
     },
     {
+      "slug": "restrocart",
+      "name": "RestroCart",
+      "category": "Ecommerce",
+      "agent_readiness_checks": {
+        "machine_readable": "yes",
+        "auth_type": "unknown",
+        "pay_per_use": "yes",
+        "agent_controls": "unknown",
+        "tool_annotations": "unknown",
+        "liveness": "unknown"
+      },
+      "mcp": true,
+      "openapi": null,
+      "agentready_url": "https://agentready-tools.com/tools/restrocart?ref=github"
+    },
+    {
       "slug": "revenuecat-mcp",
       "name": "RevenueCat MCP server",
       "category": "Mobile app development",
@@ -4980,6 +5220,22 @@
       "mcp": false,
       "openapi": null,
       "agentready_url": "https://agentready-tools.com/tools/rippling-api?ref=github"
+    },
+    {
+      "slug": "roamsonar",
+      "name": "RoamSonar",
+      "category": "Flights and travel",
+      "agent_readiness_checks": {
+        "machine_readable": "yes",
+        "auth_type": "unknown",
+        "pay_per_use": "yes",
+        "agent_controls": "unknown",
+        "tool_annotations": "unknown",
+        "liveness": "unknown"
+      },
+      "mcp": true,
+      "openapi": null,
+      "agentready_url": "https://agentready-tools.com/tools/roamsonar?ref=github"
     },
     {
       "slug": "rocketreach",
@@ -5110,6 +5366,22 @@
       "agentready_url": "https://agentready-tools.com/tools/scraperlink-google-search-results-serp-scraper?ref=github"
     },
     {
+      "slug": "scrapewise",
+      "name": "Scrapewise",
+      "category": "Web scraping APIs",
+      "agent_readiness_checks": {
+        "machine_readable": "yes",
+        "auth_type": "unknown",
+        "pay_per_use": "yes",
+        "agent_controls": "unknown",
+        "tool_annotations": "unknown",
+        "liveness": "unknown"
+      },
+      "mcp": true,
+      "openapi": null,
+      "agentready_url": "https://agentready-tools.com/tools/scrapewise?ref=github"
+    },
+    {
       "slug": "sec-edgar-api",
       "name": "SEC EDGAR data APIs",
       "category": "Government, Regulation, Legal & Policy",
@@ -5226,8 +5498,8 @@
       "name": "ShipEngine",
       "category": "Shipping, logistics, and tracking",
       "agent_readiness_checks": {
-        "machine_readable": "unknown",
-        "auth_type": "unknown",
+        "machine_readable": "yes",
+        "auth_type": "yes",
         "pay_per_use": "unknown",
         "agent_controls": "unknown",
         "tool_annotations": "unknown",
@@ -5572,6 +5844,22 @@
       "mcp": false,
       "openapi": null,
       "agentready_url": "https://agentready-tools.com/tools/supreme-coder-linkedin-post?ref=github"
+    },
+    {
+      "slug": "switch406",
+      "name": "Switch406",
+      "category": "Crypto and onchain data",
+      "agent_readiness_checks": {
+        "machine_readable": "yes",
+        "auth_type": "unknown",
+        "pay_per_use": "yes",
+        "agent_controls": "unknown",
+        "tool_annotations": "unknown",
+        "liveness": "unknown"
+      },
+      "mcp": true,
+      "openapi": null,
+      "agentready_url": "https://agentready-tools.com/tools/switch406?ref=github"
     },
     {
       "slug": "tavily",
@@ -5990,6 +6278,22 @@
       "agentready_url": "https://agentready-tools.com/tools/vercel-mcp?ref=github"
     },
     {
+      "slug": "vidmoat",
+      "name": "Vidmoat",
+      "category": "Video",
+      "agent_readiness_checks": {
+        "machine_readable": "yes",
+        "auth_type": "unknown",
+        "pay_per_use": "yes",
+        "agent_controls": "unknown",
+        "tool_annotations": "unknown",
+        "liveness": "unknown"
+      },
+      "mcp": true,
+      "openapi": null,
+      "agentready_url": "https://agentready-tools.com/tools/vidmoat?ref=github"
+    },
+    {
       "slug": "visa-intelligent-commerce",
       "name": "Visa Intelligent Commerce",
       "category": "Payments and agent commerce",
@@ -6214,6 +6518,22 @@
       "agentready_url": "https://agentready-tools.com/tools/world-news-api?ref=github"
     },
     {
+      "slug": "x9",
+      "name": "X9",
+      "category": "Code sandboxes",
+      "agent_readiness_checks": {
+        "machine_readable": "yes",
+        "auth_type": "unknown",
+        "pay_per_use": "unknown",
+        "agent_controls": "unknown",
+        "tool_annotations": "unknown",
+        "liveness": "unknown"
+      },
+      "mcp": true,
+      "openapi": null,
+      "agentready_url": "https://agentready-tools.com/tools/x9?ref=github"
+    },
+    {
       "slug": "xata",
       "name": "Xata",
       "category": "Managed databases and backend platforms",
@@ -6244,6 +6564,22 @@
       "mcp": false,
       "openapi": null,
       "agentready_url": "https://agentready-tools.com/tools/xero?ref=github"
+    },
+    {
+      "slug": "youth4work",
+      "name": "Youth4work",
+      "category": "Jobs",
+      "agent_readiness_checks": {
+        "machine_readable": "yes",
+        "auth_type": "unknown",
+        "pay_per_use": "unknown",
+        "agent_controls": "unknown",
+        "tool_annotations": "unknown",
+        "liveness": "unknown"
+      },
+      "mcp": true,
+      "openapi": null,
+      "agentready_url": "https://agentready-tools.com/tools/youth4work?ref=github"
     },
     {
       "slug": "zapier-mcp",
