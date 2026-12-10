@@ -2,6 +2,18 @@
 
 An [Agent Skill](https://agentskills.io/specification) that teaches an AI agent how to search the [AgentReady Tools](https://agentready-tools.com) catalog and pick an API, scraper, official MCP server, or data source for a task.
 
+## Popular AgentReady tasks
+
+| What your agent needs to do | Task guide |
+| --- | --- |
+| Create an animated video | [Create an animated video on AgentReady](https://agentready-tools.com/task/create-animated-video) |
+| Deploy a website | [Deploy a website on AgentReady](https://agentready-tools.com/task/deploy-website) |
+| Track a parcel | [Track a parcel on AgentReady](https://agentready-tools.com/task/track-parcel) |
+| Find current news sources | [Find current news sources on AgentReady](https://agentready-tools.com/task/find-news) |
+| Find parking tools and data | [Find parking tools and data on AgentReady](https://agentready-tools.com/task/find-parking) |
+| Find a research paper | [Find a research paper on AgentReady](https://agentready-tools.com/task/find-research-paper) |
+| Look up official legal information | [Look up official legal information on AgentReady](https://agentready-tools.com/task/look-up-legal-information) |
+
 ## Open catalog
 
 Browse the generated [JSON catalog](catalog/catalog.json) or [CSV catalog](catalog/catalog.csv), with more than 250 listings. It includes AgentReady-authored categories and readiness checks, MCP status, and links to each AgentReady tool page. It excludes vendor descriptions and vendor URLs. OpenAPI status is null when the source has no separately verified OpenAPI flag.
