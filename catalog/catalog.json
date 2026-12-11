@@ -2,7 +2,7 @@
   "name": "AgentReady Tools open catalog",
   "source": "https://agentready-tools.com/tools.json",
   "source_updated": "2026-11-16",
-  "source_count": 415,
+  "source_count": 426,
   "data_license": "CC-BY-4.0",
   "tools": [
     {
@@ -148,6 +148,22 @@
       "mcp": false,
       "openapi": null,
       "agentready_url": "https://agentready-tools.com/tools/alchemy?ref=github"
+    },
+    {
+      "slug": "allmcps",
+      "name": "AllMCPs",
+      "category": "Search and SEO",
+      "agent_readiness_checks": {
+        "machine_readable": "yes",
+        "auth_type": "unknown",
+        "pay_per_use": "yes",
+        "agent_controls": "unknown",
+        "tool_annotations": "unknown",
+        "liveness": "unknown"
+      },
+      "mcp": true,
+      "openapi": null,
+      "agentready_url": "https://agentready-tools.com/tools/allmcps?ref=github"
     },
     {
       "slug": "alpaca",
@@ -1846,6 +1862,22 @@
       "agentready_url": "https://agentready-tools.com/tools/easyship?ref=github"
     },
     {
+      "slug": "ebay-browse-api",
+      "name": "eBay Browse API",
+      "category": "Ecommerce",
+      "agent_readiness_checks": {
+        "machine_readable": "unknown",
+        "auth_type": "unknown",
+        "pay_per_use": "unknown",
+        "agent_controls": "unknown",
+        "tool_annotations": "unknown",
+        "liveness": "unknown"
+      },
+      "mcp": false,
+      "openapi": null,
+      "agentready_url": "https://agentready-tools.com/tools/ebay-browse-api?ref=github"
+    },
+    {
       "slug": "ecfr",
       "name": "eCFR API",
       "category": "Government, Regulation, Legal & Policy",
@@ -2004,6 +2036,22 @@
       "mcp": false,
       "openapi": null,
       "agentready_url": "https://agentready-tools.com/tools/event-registry?ref=github"
+    },
+    {
+      "slug": "eventtia-mcp",
+      "name": "Eventtia MCP",
+      "category": "Workplace and collaboration",
+      "agent_readiness_checks": {
+        "machine_readable": "yes",
+        "auth_type": "unknown",
+        "pay_per_use": "unknown",
+        "agent_controls": "unknown",
+        "tool_annotations": "unknown",
+        "liveness": "unknown"
+      },
+      "mcp": true,
+      "openapi": null,
+      "agentready_url": "https://agentready-tools.com/tools/eventtia-mcp?ref=github"
     },
     {
       "slug": "exa-agent-api",
@@ -2774,6 +2822,38 @@
       "agentready_url": "https://agentready-tools.com/tools/helius?ref=github"
     },
     {
+      "slug": "herascrape",
+      "name": "herascrape",
+      "category": "Social media",
+      "agent_readiness_checks": {
+        "machine_readable": "yes",
+        "auth_type": "unknown",
+        "pay_per_use": "unknown",
+        "agent_controls": "unknown",
+        "tool_annotations": "unknown",
+        "liveness": "unknown"
+      },
+      "mcp": true,
+      "openapi": null,
+      "agentready_url": "https://agentready-tools.com/tools/herascrape?ref=github"
+    },
+    {
+      "slug": "higgsfield",
+      "name": "Higgsfield MCP and API",
+      "category": "Image and video generation APIs",
+      "agent_readiness_checks": {
+        "machine_readable": "yes",
+        "auth_type": "unknown",
+        "pay_per_use": "unknown",
+        "agent_controls": "unknown",
+        "tool_annotations": "unknown",
+        "liveness": "unknown"
+      },
+      "mcp": true,
+      "openapi": null,
+      "agentready_url": "https://agentready-tools.com/tools/higgsfield?ref=github"
+    },
+    {
       "slug": "hol-guard",
       "name": "HOL Guard",
       "category": "DevOps, cloud and code security",
@@ -3174,6 +3254,22 @@
       "agentready_url": "https://agentready-tools.com/tools/korea-law-open-api?ref=github"
     },
     {
+      "slug": "kunavo",
+      "name": "Kunavo API",
+      "category": "LLM inference and AI gateways",
+      "agent_readiness_checks": {
+        "machine_readable": "unknown",
+        "auth_type": "unknown",
+        "pay_per_use": "unknown",
+        "agent_controls": "unknown",
+        "tool_annotations": "unknown",
+        "liveness": "unknown"
+      },
+      "mcp": false,
+      "openapi": null,
+      "agentready_url": "https://agentready-tools.com/tools/kunavo?ref=github"
+    },
+    {
       "slug": "landing-ai",
       "name": "Landing AI",
       "category": "Documents and OCR",
@@ -3428,6 +3524,22 @@
       "mcp": false,
       "openapi": null,
       "agentready_url": "https://agentready-tools.com/tools/lusha?ref=github"
+    },
+    {
+      "slug": "macswarm",
+      "name": "Macswarm",
+      "category": "Mobile app development",
+      "agent_readiness_checks": {
+        "machine_readable": "unknown",
+        "auth_type": "unknown",
+        "pay_per_use": "yes",
+        "agent_controls": "unknown",
+        "tool_annotations": "unknown",
+        "liveness": "unknown"
+      },
+      "mcp": false,
+      "openapi": null,
+      "agentready_url": "https://agentready-tools.com/tools/macswarm?ref=github"
     },
     {
       "slug": "maestro-mcp",
@@ -4422,6 +4534,22 @@
       "agentready_url": "https://agentready-tools.com/tools/openweathermap?ref=github"
     },
     {
+      "slug": "orkas-api",
+      "name": "Orkas API",
+      "category": "LLM inference and AI gateways",
+      "agent_readiness_checks": {
+        "machine_readable": "unknown",
+        "auth_type": "unknown",
+        "pay_per_use": "yes",
+        "agent_controls": "unknown",
+        "tool_annotations": "unknown",
+        "liveness": "unknown"
+      },
+      "mcp": false,
+      "openapi": null,
+      "agentready_url": "https://agentready-tools.com/tools/orkas-api?ref=github"
+    },
+    {
       "slug": "oxylabs-ecommerce-scraper-api",
       "name": "Oxylabs E-Commerce Scraper API",
       "category": "Web scraping APIs",
@@ -4854,6 +4982,22 @@
       "agentready_url": "https://agentready-tools.com/tools/prisma-postgres?ref=github"
     },
     {
+      "slug": "propr",
+      "name": "ProPR",
+      "category": "DevOps, cloud and code security",
+      "agent_readiness_checks": {
+        "machine_readable": "yes",
+        "auth_type": "unknown",
+        "pay_per_use": "yes",
+        "agent_controls": "unknown",
+        "tool_annotations": "unknown",
+        "liveness": "unknown"
+      },
+      "mcp": true,
+      "openapi": null,
+      "agentready_url": "https://agentready-tools.com/tools/propr?ref=github"
+    },
+    {
       "slug": "prospeo",
       "name": "Prospeo",
       "category": "Company and people enrichment (official APIs)",
@@ -5252,6 +5396,22 @@
       "mcp": false,
       "openapi": null,
       "agentready_url": "https://agentready-tools.com/tools/rocketreach?ref=github"
+    },
+    {
+      "slug": "routemux",
+      "name": "RouteMux",
+      "category": "LLM inference and AI gateways",
+      "agent_readiness_checks": {
+        "machine_readable": "unknown",
+        "auth_type": "unknown",
+        "pay_per_use": "yes",
+        "agent_controls": "unknown",
+        "tool_annotations": "unknown",
+        "liveness": "unknown"
+      },
+      "mcp": false,
+      "openapi": null,
+      "agentready_url": "https://agentready-tools.com/tools/routemux?ref=github"
     },
     {
       "slug": "runway",
@@ -6260,6 +6420,22 @@
       "mcp": false,
       "openapi": null,
       "agentready_url": "https://agentready-tools.com/tools/usps-apis?ref=github"
+    },
+    {
+      "slug": "valuedge",
+      "name": "ValuEdge MCP",
+      "category": "Market and fundamental data APIs",
+      "agent_readiness_checks": {
+        "machine_readable": "yes",
+        "auth_type": "unknown",
+        "pay_per_use": "unknown",
+        "agent_controls": "unknown",
+        "tool_annotations": "unknown",
+        "liveness": "unknown"
+      },
+      "mcp": true,
+      "openapi": null,
+      "agentready_url": "https://agentready-tools.com/tools/valuedge?ref=github"
     },
     {
       "slug": "vercel-mcp",
