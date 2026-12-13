@@ -2,7 +2,7 @@
   "name": "AgentReady Tools open catalog",
   "source": "https://agentready-tools.com/tools.json",
   "source_updated": "2026-11-16",
-  "source_count": 426,
+  "source_count": 435,
   "data_license": "CC-BY-4.0",
   "tools": [
     {
@@ -724,6 +724,22 @@
       "mcp": false,
       "openapi": null,
       "agentready_url": "https://agentready-tools.com/tools/bebity-linkedin-jobs-scraper?ref=github"
+    },
+    {
+      "slug": "bigcommerce-catalog-api",
+      "name": "BigCommerce Catalog API",
+      "category": "Website builders, CMS and ecommerce",
+      "agent_readiness_checks": {
+        "machine_readable": "unknown",
+        "auth_type": "unknown",
+        "pay_per_use": "unknown",
+        "agent_controls": "unknown",
+        "tool_annotations": "unknown",
+        "liveness": "unknown"
+      },
+      "mcp": false,
+      "openapi": null,
+      "agentready_url": "https://agentready-tools.com/tools/bigcommerce-catalog-api?ref=github"
     },
     {
       "slug": "bigquery-mcp",
@@ -1798,6 +1814,22 @@
       "agentready_url": "https://agentready-tools.com/tools/drugbank?ref=github"
     },
     {
+      "slug": "duda-sites-api",
+      "name": "Duda Sites API",
+      "category": "Website builders, CMS and ecommerce",
+      "agent_readiness_checks": {
+        "machine_readable": "unknown",
+        "auth_type": "unknown",
+        "pay_per_use": "unknown",
+        "agent_controls": "unknown",
+        "tool_annotations": "unknown",
+        "liveness": "unknown"
+      },
+      "mcp": false,
+      "openapi": null,
+      "agentready_url": "https://agentready-tools.com/tools/duda-sites-api?ref=github"
+    },
+    {
       "slug": "duffel",
       "name": "Duffel",
       "category": "Flights and travel",
@@ -2468,6 +2500,22 @@
       "mcp": false,
       "openapi": null,
       "agentready_url": "https://agentready-tools.com/tools/geoapify?ref=github"
+    },
+    {
+      "slug": "ghost-content-admin-api",
+      "name": "Ghost Content and Admin APIs",
+      "category": "Website builders, CMS and ecommerce",
+      "agent_readiness_checks": {
+        "machine_readable": "unknown",
+        "auth_type": "unknown",
+        "pay_per_use": "unknown",
+        "agent_controls": "unknown",
+        "tool_annotations": "unknown",
+        "liveness": "unknown"
+      },
+      "mcp": false,
+      "openapi": null,
+      "agentready_url": "https://agentready-tools.com/tools/ghost-content-admin-api?ref=github"
     },
     {
       "slug": "github-copilot-cloud-agent",
@@ -5686,6 +5734,22 @@
       "agentready_url": "https://agentready-tools.com/tools/shippo?ref=github"
     },
     {
+      "slug": "shopify-admin-graphql",
+      "name": "Shopify Admin GraphQL",
+      "category": "Website builders, CMS and ecommerce",
+      "agent_readiness_checks": {
+        "machine_readable": "unknown",
+        "auth_type": "unknown",
+        "pay_per_use": "unknown",
+        "agent_controls": "unknown",
+        "tool_annotations": "unknown",
+        "liveness": "unknown"
+      },
+      "mcp": false,
+      "openapi": null,
+      "agentready_url": "https://agentready-tools.com/tools/shopify-admin-graphql?ref=github"
+    },
+    {
       "slug": "shopify-dev-mcp",
       "name": "Shopify Dev MCP",
       "category": "Official platform servers",
@@ -5844,6 +5908,22 @@
       "mcp": true,
       "openapi": null,
       "agentready_url": "https://agentready-tools.com/tools/snowflake-mcp?ref=github"
+    },
+    {
+      "slug": "squarespace-commerce-api",
+      "name": "Squarespace Commerce APIs",
+      "category": "Website builders, CMS and ecommerce",
+      "agent_readiness_checks": {
+        "machine_readable": "unknown",
+        "auth_type": "unknown",
+        "pay_per_use": "unknown",
+        "agent_controls": "unknown",
+        "tool_annotations": "unknown",
+        "liveness": "unknown"
+      },
+      "mcp": false,
+      "openapi": null,
+      "agentready_url": "https://agentready-tools.com/tools/squarespace-commerce-api?ref=github"
     },
     {
       "slug": "stability-ai",
@@ -6614,6 +6694,22 @@
       "agentready_url": "https://agentready-tools.com/tools/wise?ref=github"
     },
     {
+      "slug": "wix-mcp",
+      "name": "Wix MCP",
+      "category": "Website builders, CMS and ecommerce",
+      "agent_readiness_checks": {
+        "machine_readable": "yes",
+        "auth_type": "unknown",
+        "pay_per_use": "unknown",
+        "agent_controls": "unknown",
+        "tool_annotations": "unknown",
+        "liveness": "unknown"
+      },
+      "mcp": true,
+      "openapi": null,
+      "agentready_url": "https://agentready-tools.com/tools/wix-mcp?ref=github"
+    },
+    {
       "slug": "wolfram-alpha-llm-api",
       "name": "Wolfram|Alpha LLM API",
       "category": "Research and knowledge",
@@ -6644,6 +6740,54 @@
       "mcp": true,
       "openapi": null,
       "agentready_url": "https://agentready-tools.com/tools/wolfram-mcp-service?ref=github"
+    },
+    {
+      "slug": "woocommerce-apis",
+      "name": "WooCommerce APIs",
+      "category": "Website builders, CMS and ecommerce",
+      "agent_readiness_checks": {
+        "machine_readable": "unknown",
+        "auth_type": "unknown",
+        "pay_per_use": "unknown",
+        "agent_controls": "unknown",
+        "tool_annotations": "unknown",
+        "liveness": "unknown"
+      },
+      "mcp": false,
+      "openapi": null,
+      "agentready_url": "https://agentready-tools.com/tools/woocommerce-apis?ref=github"
+    },
+    {
+      "slug": "wordpress-com-rest-api",
+      "name": "WordPress.com REST API",
+      "category": "Website builders, CMS and ecommerce",
+      "agent_readiness_checks": {
+        "machine_readable": "unknown",
+        "auth_type": "unknown",
+        "pay_per_use": "unknown",
+        "agent_controls": "unknown",
+        "tool_annotations": "unknown",
+        "liveness": "unknown"
+      },
+      "mcp": false,
+      "openapi": null,
+      "agentready_url": "https://agentready-tools.com/tools/wordpress-com-rest-api?ref=github"
+    },
+    {
+      "slug": "wordpress-rest-api",
+      "name": "WordPress REST API",
+      "category": "Website builders, CMS and ecommerce",
+      "agent_readiness_checks": {
+        "machine_readable": "unknown",
+        "auth_type": "unknown",
+        "pay_per_use": "unknown",
+        "agent_controls": "unknown",
+        "tool_annotations": "unknown",
+        "liveness": "unknown"
+      },
+      "mcp": false,
+      "openapi": null,
+      "agentready_url": "https://agentready-tools.com/tools/wordpress-rest-api?ref=github"
     },
     {
       "slug": "workday-mcp",
