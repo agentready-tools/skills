@@ -58,14 +58,14 @@
       "name": "Affinity",
       "category": "CRM and official sales APIs",
       "agent_readiness_checks": {
-        "machine_readable": "unknown",
-        "auth_type": "unknown",
-        "pay_per_use": "unknown",
+        "machine_readable": "yes",
+        "auth_type": "yes",
+        "pay_per_use": "no",
         "agent_controls": "unknown",
         "tool_annotations": "unknown",
         "liveness": "unknown"
       },
-      "mcp": false,
+      "mcp": true,
       "openapi": null,
       "agentready_url": "https://agentready-tools.com/tools/affinity?ref=github"
     },
@@ -1099,8 +1099,8 @@
       "category": "CRM and official sales APIs",
       "agent_readiness_checks": {
         "machine_readable": "yes",
-        "auth_type": "unknown",
-        "pay_per_use": "unknown",
+        "auth_type": "yes",
+        "pay_per_use": "no",
         "agent_controls": "unknown",
         "tool_annotations": "unknown",
         "liveness": "unknown"
@@ -1114,14 +1114,14 @@
       "name": "Cloudbrowser",
       "category": "Browser automation",
       "agent_readiness_checks": {
-        "machine_readable": "unknown",
-        "auth_type": "unknown",
+        "machine_readable": "yes",
+        "auth_type": "yes",
         "pay_per_use": "yes",
         "agent_controls": "unknown",
         "tool_annotations": "unknown",
         "liveness": "unknown"
       },
-      "mcp": false,
+      "mcp": true,
       "openapi": null,
       "agentready_url": "https://agentready-tools.com/tools/cloudbrowser?ref=github"
     },
@@ -1387,8 +1387,8 @@
       "category": "CRM and official sales APIs",
       "agent_readiness_checks": {
         "machine_readable": "unknown",
-        "auth_type": "unknown",
-        "pay_per_use": "unknown",
+        "auth_type": "yes",
+        "pay_per_use": "no",
         "agent_controls": "unknown",
         "tool_annotations": "unknown",
         "liveness": "unknown"
@@ -1531,7 +1531,7 @@
       "category": "Company and people enrichment (official APIs)",
       "agent_readiness_checks": {
         "machine_readable": "yes",
-        "auth_type": "unknown",
+        "auth_type": "yes",
         "pay_per_use": "yes",
         "agent_controls": "unknown",
         "tool_annotations": "unknown",
@@ -1979,8 +1979,8 @@
       "category": "Health and biomedical data",
       "agent_readiness_checks": {
         "machine_readable": "yes",
-        "auth_type": "unknown",
-        "pay_per_use": "yes",
+        "auth_type": "yes",
+        "pay_per_use": "no",
         "agent_controls": "unknown",
         "tool_annotations": "unknown",
         "liveness": "unknown"
@@ -2394,14 +2394,14 @@
       "name": "FreshBooks",
       "category": "Banking, accounting, and open banking",
       "agent_readiness_checks": {
-        "machine_readable": "unknown",
-        "auth_type": "unknown",
-        "pay_per_use": "unknown",
+        "machine_readable": "yes",
+        "auth_type": "yes",
+        "pay_per_use": "no",
         "agent_controls": "unknown",
         "tool_annotations": "unknown",
         "liveness": "unknown"
       },
-      "mcp": false,
+      "mcp": true,
       "openapi": null,
       "agentready_url": "https://agentready-tools.com/tools/freshbooks?ref=github"
     },
@@ -2490,14 +2490,14 @@
       "name": "Geoapify",
       "category": "Maps and geocoding APIs",
       "agent_readiness_checks": {
-        "machine_readable": "unknown",
-        "auth_type": "unknown",
-        "pay_per_use": "unknown",
+        "machine_readable": "yes",
+        "auth_type": "yes",
+        "pay_per_use": "yes",
         "agent_controls": "unknown",
         "tool_annotations": "unknown",
         "liveness": "unknown"
       },
-      "mcp": false,
+      "mcp": true,
       "openapi": null,
       "agentready_url": "https://agentready-tools.com/tools/geoapify?ref=github"
     },
@@ -2507,8 +2507,8 @@
       "category": "Website builders, CMS and ecommerce",
       "agent_readiness_checks": {
         "machine_readable": "unknown",
-        "auth_type": "unknown",
-        "pay_per_use": "unknown",
+        "auth_type": "yes",
+        "pay_per_use": "no",
         "agent_controls": "unknown",
         "tool_annotations": "unknown",
         "liveness": "unknown"
@@ -2571,8 +2571,8 @@
       "category": "Speech",
       "agent_readiness_checks": {
         "machine_readable": "yes",
-        "auth_type": "unknown",
-        "pay_per_use": "unknown",
+        "auth_type": "yes",
+        "pay_per_use": "yes",
         "agent_controls": "unknown",
         "tool_annotations": "unknown",
         "liveness": "unknown"
@@ -2939,8 +2939,8 @@
       "category": "Flights and travel",
       "agent_readiness_checks": {
         "machine_readable": "unknown",
-        "auth_type": "unknown",
-        "pay_per_use": "unknown",
+        "auth_type": "yes",
+        "pay_per_use": "yes",
         "agent_controls": "unknown",
         "tool_annotations": "unknown",
         "liveness": "unknown"
@@ -3258,14 +3258,14 @@
       "name": "Kernel",
       "category": "Browser automation",
       "agent_readiness_checks": {
-        "machine_readable": "unknown",
-        "auth_type": "unknown",
+        "machine_readable": "yes",
+        "auth_type": "yes",
         "pay_per_use": "yes",
         "agent_controls": "unknown",
         "tool_annotations": "unknown",
         "liveness": "unknown"
       },
-      "mcp": false,
+      "mcp": true,
       "openapi": null,
       "agentready_url": "https://agentready-tools.com/tools/kernel?ref=github"
     },
@@ -3722,14 +3722,14 @@
       "name": "Massive",
       "category": "Market and fundamental data APIs",
       "agent_readiness_checks": {
-        "machine_readable": "unknown",
-        "auth_type": "unknown",
+        "machine_readable": "yes",
+        "auth_type": "yes",
         "pay_per_use": "unknown",
         "agent_controls": "unknown",
         "tool_annotations": "unknown",
         "liveness": "unknown"
       },
-      "mcp": false,
+      "mcp": true,
       "openapi": null,
       "agentready_url": "https://agentready-tools.com/tools/massive?ref=github"
     },
@@ -4251,8 +4251,8 @@
       "category": "News and current-events APIs",
       "agent_readiness_checks": {
         "machine_readable": "unknown",
-        "auth_type": "unknown",
-        "pay_per_use": "unknown",
+        "auth_type": "yes",
+        "pay_per_use": "yes",
         "agent_controls": "unknown",
         "tool_annotations": "unknown",
         "liveness": "unknown"
@@ -4282,14 +4282,14 @@
       "name": "Newsdata.io",
       "category": "News and current-events APIs",
       "agent_readiness_checks": {
-        "machine_readable": "unknown",
-        "auth_type": "unknown",
-        "pay_per_use": "unknown",
+        "machine_readable": "yes",
+        "auth_type": "yes",
+        "pay_per_use": "no",
         "agent_controls": "unknown",
         "tool_annotations": "unknown",
         "liveness": "unknown"
       },
-      "mcp": false,
+      "mcp": true,
       "openapi": null,
       "agentready_url": "https://agentready-tools.com/tools/newsdata-io?ref=github"
     },
@@ -4395,8 +4395,8 @@
       "category": "Weather",
       "agent_readiness_checks": {
         "machine_readable": "unknown",
-        "auth_type": "unknown",
-        "pay_per_use": "yes",
+        "auth_type": "yes",
+        "pay_per_use": "no",
         "agent_controls": "unknown",
         "tool_annotations": "unknown",
         "liveness": "unknown"
@@ -4554,14 +4554,14 @@
       "name": "OpenSanctions",
       "category": "Government, Regulation, Legal & Policy",
       "agent_readiness_checks": {
-        "machine_readable": "unknown",
+        "machine_readable": "yes",
         "auth_type": "yes",
-        "pay_per_use": "unknown",
+        "pay_per_use": "yes",
         "agent_controls": "unknown",
         "tool_annotations": "unknown",
         "liveness": "unknown"
       },
-      "mcp": false,
+      "mcp": true,
       "openapi": null,
       "agentready_url": "https://agentready-tools.com/tools/opensanctions?ref=github"
     },
@@ -4955,7 +4955,7 @@
       "category": "Marketing and ads",
       "agent_readiness_checks": {
         "machine_readable": "yes",
-        "auth_type": "unknown",
+        "auth_type": "yes",
         "pay_per_use": "unknown",
         "agent_controls": "unknown",
         "tool_annotations": "unknown",
@@ -5226,14 +5226,14 @@
       "name": "Recraft",
       "category": "Image and video generation APIs",
       "agent_readiness_checks": {
-        "machine_readable": "unknown",
-        "auth_type": "unknown",
+        "machine_readable": "yes",
+        "auth_type": "yes",
         "pay_per_use": "unknown",
         "agent_controls": "unknown",
         "tool_annotations": "unknown",
         "liveness": "unknown"
       },
-      "mcp": false,
+      "mcp": true,
       "openapi": null,
       "agentready_url": "https://agentready-tools.com/tools/recraft?ref=github"
     },
@@ -5291,8 +5291,8 @@
       "category": "Image and video generation APIs",
       "agent_readiness_checks": {
         "machine_readable": "yes",
-        "auth_type": "unknown",
-        "pay_per_use": "unknown",
+        "auth_type": "yes",
+        "pay_per_use": "yes",
         "agent_controls": "unknown",
         "tool_annotations": "unknown",
         "liveness": "unknown"
@@ -5434,14 +5434,14 @@
       "name": "RocketReach",
       "category": "Company and people enrichment (official APIs)",
       "agent_readiness_checks": {
-        "machine_readable": "unknown",
-        "auth_type": "unknown",
-        "pay_per_use": "unknown",
+        "machine_readable": "yes",
+        "auth_type": "yes",
+        "pay_per_use": "yes",
         "agent_controls": "unknown",
         "tool_annotations": "unknown",
         "liveness": "unknown"
       },
-      "mcp": false,
+      "mcp": true,
       "openapi": null,
       "agentready_url": "https://agentready-tools.com/tools/rocketreach?ref=github"
     },
@@ -5703,12 +5703,12 @@
     },
     {
       "slug": "shipengine",
-      "name": "ShipEngine",
+      "name": "ShipStation API (formerly ShipEngine)",
       "category": "Shipping, logistics, and tracking",
       "agent_readiness_checks": {
         "machine_readable": "yes",
         "auth_type": "yes",
-        "pay_per_use": "unknown",
+        "pay_per_use": "no",
         "agent_controls": "unknown",
         "tool_annotations": "unknown",
         "liveness": "unknown"
@@ -5947,8 +5947,8 @@
       "category": "Browser automation",
       "agent_readiness_checks": {
         "machine_readable": "yes",
-        "auth_type": "unknown",
-        "pay_per_use": "unknown",
+        "auth_type": "yes",
+        "pay_per_use": "yes",
         "agent_controls": "unknown",
         "tool_annotations": "unknown",
         "liveness": "unknown"
@@ -6171,7 +6171,7 @@
       "category": "Company and people enrichment (official APIs)",
       "agent_readiness_checks": {
         "machine_readable": "unknown",
-        "auth_type": "unknown",
+        "auth_type": "yes",
         "pay_per_use": "unknown",
         "agent_controls": "unknown",
         "tool_annotations": "unknown",
@@ -6218,14 +6218,14 @@
       "name": "Tiger Data (Timescale)",
       "category": "Managed databases and backend platforms",
       "agent_readiness_checks": {
-        "machine_readable": "unknown",
-        "auth_type": "unknown",
-        "pay_per_use": "unknown",
+        "machine_readable": "yes",
+        "auth_type": "yes",
+        "pay_per_use": "yes",
         "agent_controls": "unknown",
         "tool_annotations": "unknown",
         "liveness": "unknown"
       },
-      "mcp": false,
+      "mcp": true,
       "openapi": null,
       "agentready_url": "https://agentready-tools.com/tools/tiger-data?ref=github"
     },
@@ -6826,14 +6826,14 @@
       "name": "World News API",
       "category": "News and current-events APIs",
       "agent_readiness_checks": {
-        "machine_readable": "unknown",
-        "auth_type": "unknown",
-        "pay_per_use": "unknown",
+        "machine_readable": "yes",
+        "auth_type": "yes",
+        "pay_per_use": "yes",
         "agent_controls": "unknown",
         "tool_annotations": "unknown",
         "liveness": "unknown"
       },
-      "mcp": false,
+      "mcp": true,
       "openapi": null,
       "agentready_url": "https://agentready-tools.com/tools/world-news-api?ref=github"
     },
@@ -6858,14 +6858,14 @@
       "name": "Xata",
       "category": "Managed databases and backend platforms",
       "agent_readiness_checks": {
-        "machine_readable": "unknown",
-        "auth_type": "unknown",
+        "machine_readable": "yes",
+        "auth_type": "yes",
         "pay_per_use": "unknown",
         "agent_controls": "unknown",
         "tool_annotations": "unknown",
         "liveness": "unknown"
       },
-      "mcp": false,
+      "mcp": true,
       "openapi": null,
       "agentready_url": "https://agentready-tools.com/tools/xata?ref=github"
     },
