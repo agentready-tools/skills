@@ -2,7 +2,7 @@
   "name": "AgentReady Tools open catalog",
   "source": "https://agentready-tools.com/tools.json",
   "source_updated": "2026-11-16",
-  "source_count": 435,
+  "source_count": 436,
   "data_license": "CC-BY-4.0",
   "tools": [
     {
@@ -2996,6 +2996,22 @@
       "mcp": true,
       "openapi": null,
       "agentready_url": "https://agentready-tools.com/tools/hunter-io?ref=github"
+    },
+    {
+      "slug": "hyperframes",
+      "name": "HyperFrames by HeyGen",
+      "category": "Image and video generation APIs",
+      "agent_readiness_checks": {
+        "machine_readable": "yes",
+        "auth_type": "yes",
+        "pay_per_use": "yes",
+        "agent_controls": "unknown",
+        "tool_annotations": "unknown",
+        "liveness": "unknown"
+      },
+      "mcp": true,
+      "openapi": null,
+      "agentready_url": "https://agentready-tools.com/tools/hyperframes?ref=github"
     },
     {
       "slug": "ibkr-web-api",
