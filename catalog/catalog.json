@@ -2,7 +2,7 @@
   "name": "AgentReady Tools open catalog",
   "source": "https://agentready-tools.com/tools.json",
   "source_updated": "2026-11-16",
-  "source_count": 436,
+  "source_count": 437,
   "data_license": "CC-BY-4.0",
   "tools": [
     {
@@ -132,6 +132,22 @@
       "mcp": true,
       "openapi": null,
       "agentready_url": "https://agentready-tools.com/tools/airtable-mcp?ref=github"
+    },
+    {
+      "slug": "aiven-claimable-postgresql",
+      "name": "Aiven Claimable PostgreSQL",
+      "category": "Managed databases and backend platforms",
+      "agent_readiness_checks": {
+        "machine_readable": "unknown",
+        "auth_type": "unknown",
+        "pay_per_use": "unknown",
+        "agent_controls": "unknown",
+        "tool_annotations": "unknown",
+        "liveness": "unknown"
+      },
+      "mcp": false,
+      "openapi": null,
+      "agentready_url": "https://agentready-tools.com/tools/aiven-claimable-postgresql?ref=github"
     },
     {
       "slug": "alchemy",
